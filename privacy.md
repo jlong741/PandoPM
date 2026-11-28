@@ -1,0 +1,52 @@
+---
+title: PandoPM privacy policy
+---
+
+# Privacy policy
+
+*Last updated: 2026-11-28*
+
+PandoPM is a Mac app made by Jonathan Long. This policy explains what happens to your information when you use it.
+
+## The short version
+
+PandoPM does not collect any information about you. Your projects stay on your Mac.
+
+## What PandoPM stores, and where
+
+- **Your projects.** PandoPM saves every project as files in a folder you choose on your Mac. Those files stay there. You can open, copy or delete them at any time, with or without PandoPM.
+- **Your preferences.** Settings such as text size, and which folder you chose, are saved on your Mac in the usual macOS way.
+
+## What PandoPM never does
+
+- It has no network access. The app cannot connect to the internet.
+- It has no account, no sign-in and no server. There is no PandoPM server to send anything to.
+- It has no analytics, no advertising, no tracking and no crash-reporting tools.
+- It does not share or sell information, because it never receives any.
+
+## When you share something yourself
+
+- **Email.** When you choose to email a status report, PandoPM opens a draft in your own mail app. You decide whether to send it, and your mail app sends it. PandoPM never sends mail itself. If any recipient is outside your company, account, card and Social Security numbers are masked in the draft first.
+- **Feedback.** Help > Report a Problem and Help > Suggest an Idea open a filled-in GitHub form in your web browser. Pando adds only its version, the macOS version, the kind of Mac and the mode, never document content. In anything you type, it masks account, card and Social Security numbers and removes email addresses, home folder paths and your company's name, then shows you the exact text. Crash reports from macOS stay on your Mac until you choose to report one. Nothing is sent until you press Submit on GitHub. Your company can turn this off.
+- **Printing and copying.** A report you print or copy goes wherever you send it.
+- **Calendar files.** A calendar file you export goes to the place you save it.
+
+## On a company Mac
+
+Your company can install a configuration profile that sets your company's email domain, adds its own masking rules and chooses a OneDrive folder for backups. With a backup folder set, PandoPM writes a copy of each project into that folder on your Mac. The OneDrive app, which your company manages, uploads it. PandoPM itself still sends nothing over the network. Your company's own policies cover what happens in its OneDrive.
+
+## Apple
+
+You get PandoPM from the Mac App Store, so Apple's privacy policy covers the download and any purchase. PandoPM receives none of that information.
+
+## Children
+
+PandoPM is not directed at children and collects no information from anyone.
+
+## Changes
+
+If this policy changes, the new version will be posted on this page with a new date. Because PandoPM collects nothing, a change can't affect information already collected.
+
+## Contact
+
+Questions about privacy: [pandopm@outlook.com](mailto:pandopm@outlook.com).
