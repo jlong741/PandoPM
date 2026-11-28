@@ -31,6 +31,12 @@ PandoPM does not collect any information about you. Your projects stay on your M
 - **Printing and copying.** A report you print or copy goes wherever you send it.
 - **Calendar files.** A calendar file you export goes to the place you save it.
 
+## Keeping and deleting what you send
+
+- **Your projects** are files on your Mac. To delete them, delete the folder. PandoPM keeps no other copy.
+- **Feedback you submit** becomes an issue on GitHub that only the developer can see. GitHub's own privacy statement covers it. It is kept until the report is dealt with. To have your report deleted, email [pandopm@outlook.com](mailto:pandopm@outlook.com) and it will be removed.
+- **Email you send** is kept by you and the people you send it to, under your mail provider's terms.
+
 ## On a company Mac
 
 Your company can install a configuration profile that sets your company's email domain, adds its own masking rules and chooses a OneDrive folder for backups. With a backup folder set, PandoPM writes a copy of each project into that folder on your Mac. The OneDrive app, which your company manages, uploads it. PandoPM itself still sends nothing over the network. Your company's own policies cover what happens in its OneDrive.
