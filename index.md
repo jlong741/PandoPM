@@ -8,6 +8,5 @@ PandoPM is a project tracker for the Mac. It keeps every project as plain, reada
 
 - [Privacy policy](privacy.html)
 - [Support](support.html)
-- [Security rules and their proofs](security.html)
 
 © Jonathan Long. All rights reserved.
