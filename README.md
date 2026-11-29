@@ -4,6 +4,8 @@ Privacy policy and support information for PandoPM, a private, offline project m
 
 The site is at **https://jlong741.github.io/PandoPM/**.
 
+Join the public beta on TestFlight: **https://testflight.apple.com/join/QR3Sj36r** (macOS 14 or later, with Apple's TestFlight app).
+
 - [Privacy policy](privacy.md)
 - [Support](support.md)
 
