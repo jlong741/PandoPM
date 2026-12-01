@@ -31,6 +31,9 @@ Yes. Turn on System Settings > Keyboard > Keyboard navigation. Tab then moves be
 **How many projects can I have?**
 Up to 100 projects, each with up to 10,000 documents.
 
+**How do I turn a meeting into updates?**
+Ask your AI assistant for "PandoPM updates" with the [PandoPM Updates skill](updates-skill.html), copy what it writes and choose File > Paste Updates….
+
 ## For IT departments
 
-PandoPM reads company settings only from a configuration profile you install with your device management tool, such as Jamf. To get a summary of each protection, the sample profile and a description of each setting, email [pandopm@outlook.com](mailto:pandopm@outlook.com).
+PandoPM reads company settings only from a configuration profile you install with your device management tool, such as Jamf. The [security summary for IT](it.html) describes each protection and setting. For a sample profile, email [pandopm@outlook.com](mailto:pandopm@outlook.com).
