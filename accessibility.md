@@ -12,7 +12,7 @@ The tasks checked are: opening a project and moving between its views, finding a
 
 - **VoiceOver.** Every button has a name, and every item on the Board, in the Outline and on the Timeline is read with its title, state, owner and due date. Moving a card between Board columns doesn't need dragging: VoiceOver's Actions list and the Item menu set the state.
 - **Voice Control.** Every button has a name you can say, and "Show names" shows them.
-- **Full Keyboard Access.** Tab moves between items, Return or Space selects one, and the Item menu has a key for each change. Item > Edit Document opens a document for editing.
+- **Full Keyboard Access.** Tab moves between items, Return or Space selects one, and the Item menu has a key for each change. View > Edit Document (Command-E) opens a document for editing.
 - **Dark Interface.** PandoPM follows Light and Dark appearance.
 - **Sufficient Contrast.** Text and controls meet the WCAG 2.2 AA contrast figures in Light and Dark, and go further with Increase Contrast on.
 - **Differentiate Without Color Alone.** Every state is shown with a word or a symbol as well as a color.
